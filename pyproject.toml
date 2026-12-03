@@ -1,0 +1,16 @@
+[project]
+name = "continuum-bench"
+version = "0.2.0"
+description = "Seeded Edge-Fog-Cloud latency simulator, weighted decision matrix, and OpenCV HTTP vision worker."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Sanchitha V" }]
+
+[project.urls]
+Repository = "https://github.com/Sanchitha-V/continuum-bench"
+Issues = "https://github.com/Sanchitha-V/continuum-bench/issues"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

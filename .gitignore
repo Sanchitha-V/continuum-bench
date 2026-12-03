@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+env/
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+# Generated benchmark output
+results/
+*.log
+.DS_Store
+.idea/
+.vscode/
